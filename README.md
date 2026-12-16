@@ -37,11 +37,12 @@ versions:
 
 ## 出力形式
 
-各バージョンのmrbcバイナリと、対応するLICENSE/LEGALファイルが含まれます。
+各バージョンのmrbcバイナリと、対応するLICENSE/LEGALファイル、およびマニフェストファイルが含まれます。
 
 ```
 build.tar.gz
 └── built/
+    ├── manifest.yaml
     ├── mrbc-2.0.1
     ├── mrbc-2.0.1-LICENSE
     ├── mrbc-2.0.1-LEGAL
@@ -52,6 +53,18 @@ build.tar.gz
     ├── mrbc-3.4.0
     ├── mrbc-3.4.0-LICENSE
     └── mrbc-3.4.0-LEGAL
+```
+
+`manifest.yaml` は内容物の情報を一覧するファイルで、以下のような形式です。
+
+```yaml
+compilers:
+  - version: 3.3.0
+    path: mrbc-3.3.0
+    rite: RITE0300
+  - version: 3.4.0
+    path: mrbc-3.4.0
+    rite: RITE0300
 ```
 
 ## 対応プラットフォーム
