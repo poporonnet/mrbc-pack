@@ -26,7 +26,7 @@ versions.each do |version|
       rite = out[0, 8]
       raise "failed to retrieve rite version" unless rite =~ /^RITE\d{4}$/
 
-      manifest["compilers"] = { "version" => version, "path" => bin, "rite" => rite }
+      manifest["compilers"] << { "version" => version, "path" => bin, "rite" => rite }
    end
 end
 
